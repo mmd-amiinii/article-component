@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="stylesheet" href="./src/output.css">
+  <script src="./app.js" defer></script>
+  <title>Article preview component</title>
+</head>
+<body class="h-screen flex justify-center items-center min-w-[375px] bg-[#ecf2f8]">
+  <div class="main-container">
+    <div class="article-container size-full px-[30px] max-w-[420px] sm:px-[60px] sm:max-w-[550px] mx-auto rounded-2xl lg:max-w-[900px] lg:px-[30px] lg:grid lg:grid-cols-5 relative">
+      <div class="article-header w-full h-[230px] lg:h-full rounded-t-2xl lg:rounded-none lg:rounded-l-2xl overflow-hidden lg:col-span-2">
+        <img class="size-full" src="images/drawers.jpg" alt="">
+      </div>
+      <div class="article-body w-full bg-white p-8 sm:p-10 flex flex-col gap-[25px] rounded-b-2xl lg:rounded-none lg:rounded-r-2xl lg:col-span-3">
+        <p class="text-[#48556a] font-semibold text-lg">Shift the overall look and feel by adding these wonderful touches to furniture in your home</p>
+        <p class="text-[#6d7f97]">Ever been in a room and felt like something was missing? Perhaps it felt slightly bare and uninviting. I've got some simple tips to help you make any room feel complete.</p>
+        <div class="owner-profile-container w-full h-[70px] flex justify-between items-center">
+          <div class="owner-details-container flex items-center gap-[20px]">
+            <div class="owner-picture size-[50px] rounded-full overflow-hidden">
+              <img src="images/avatar-michelle.jpg" alt="">
+            </div>
+            <div class="owner-info flex flex-col justify-between">
+              <span class="text-[#48556a] font-semibold">Michelle Appleton</span>
+              <span class="text-[#9eafc2]">28 Jun 2020</span>
+            </div>
+          </div>
+          <div class="desktop-share-btn cursor-pointer size-[35px] bg-[#ecf2f8] flex justify-center items-center rounded-full relative">
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="13"><path fill="#6E8098" d="M15 6.495L8.766.014V3.88H7.441C3.33 3.88 0 7.039 0 10.936v2.049l.589-.612C2.59 10.294 5.422 9.11 8.39 9.11h.375v3.867L15 6.495z"/></svg>
+            <div class="desktop-share-container bg-[#48556a] absolute w-[250px] rounded-lg h-[50px] p-0 justify-between bottom-[55px] flex items-center px-8 after:content-[''] after:size-[15px] after:bg-[#48556a] after:absolute after:left-[50%] after:translate-x-[-50%] after:bottom-0 after:translate-y-[50%] after:rotate-45 after:hidden lg:after:block hidden">
+              <span class="text-[#9eafc2] tracking-widest sm:tracking-[3px] lg:text-sm cursor-pointer">SHARE</span>
+              <img class="cursor-pointer" src="images/icon-facebook.svg" alt="">
+              <img class="cursor-pointer" src="images/icon-twitter.svg" alt="">
+              <img class="cursor-pointer" src="images/icon-pinterest.svg" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mobile-share-container w-full h-[80px] bg-[#48556a] relative left-0 bottom-[10px] rounded-b-2xl flex items-center justify-between px-10 hidden">
+        <div class="share-icons cursor-pointer flex items-center justify-start gap-[18px] sm:gap-[25px]">
+          <span class="text-[#9eafc2] tracking-widest sm:tracking-[3px] lg:text-sm">SHARE</span>
+          <img class="cursor-pointer" src="images/icon-facebook.svg" alt="">
+          <img class="cursor-pointer" src="images/icon-twitter.svg" alt="">
+          <img class="cursor-pointer" src="images/icon-pinterest.svg" alt="">
+        </div>
+        <div class="mobile-share-btn cursor-pointer size-[35px] lg:hidden rounded-full flex justify-center items-center bg-[#6d7f97]">
+          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="13"><path fill="#fff" d="M15 6.495L8.766.014V3.88H7.441C3.33 3.88 0 7.039 0 10.936v2.049l.589-.612C2.59 10.294 5.422 9.11 8.39 9.11h.375v3.867L15 6.495z"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
